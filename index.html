@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio personal de curso de HTML">
+    <title>Mi portafolio</title>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <h1>Mi portafolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Inicio -->
+    <section id="inicio">
+        <h2>Bienvenido</h2>
+        <p>Hola, este es mi primer sitio web con HTML.</p>
+        <img src="./imagen.png" alt="Imagen de muestra" width="300">
+    </section>
+
+    <!-- Sección sobre mí -->
+     <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Soy ingeniero en informática y me gusta el desarrollo web, movil, etc...</p>
+
+        <h3>Mis habilidades</h3>
+        <ul>
+            <li>Desarrollo web</li>
+            <li>Desarrollo móvil</li>
+            <li>Gestión de proyectos</li>
+            <li>Bases de datos</li>
+            <li>Desarrollo de aplicaciones backend</li>
+        </ul>
+
+        <h3>Mi disponibilidad</h3>
+        <table border="1">
+            <tr>
+                <th>Día</th>
+                <th>Horario</th>
+            </tr>
+            <tr>
+                <td>Lunes</td>
+                <td>15:00 - 19:00</td>
+            </tr>
+            <tr>
+                <td>Martes</td>
+                <td>19:00 - 21:00</td>
+            </tr>
+        </table>
+     </section>
+
+     <!-- Sección Galería -->
+      <section id="galeria">
+        <h2>Galería</h2>
+        <figure>
+            <img src="./goku.jpg" alt="Imagen de gokú ultra instito" width="300">
+            <figcaption>Imagen de mi proyecto</figcaption>
+        </figure>
+
+        <h3>Video de ejemplo</h3>
+        <video width="320" controls>
+            <source src="./video.mp4" type="video/mp4">
+            Tu navegador no soporta el video
+        </video>
+      </section>
+
+      <!-- Formulario de contacto -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <form action="#" method="post">
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre" required><br><br>
+
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required><br><br>
+
+            <label for="mensaje">Mensaje</label>
+            <textarea name="mensaje" id="mensaje" rows="4 required"></textarea><br><br>
+
+            <button type="submit">
+               Enviar 
+            </button>
+        </form>
+      </section>
+
+      <!-- Pie de la página -->
+       <footer>
+        <p>&copy; 2025 Mi Portafolio. Todos los derechos reservados.</p>
+        <p>
+            <a href="https://pair-programming.net" target="_blank">PairProgramming</a>
+            <a href="https://tiktok.com" target="_blank">Tiktok</a>
+        </p>
+       </footer>
+</body>
+</html>
